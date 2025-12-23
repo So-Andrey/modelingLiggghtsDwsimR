@@ -1,0 +1,16 @@
+solid LIGGGHTS_STL_EXPORT
+  facet normal 3.58979e-09 2.31204e-25 -1
+    outer loop
+      vertex 0.03 -0.07 -0.05
+      vertex -0.04 0.07 -0.05
+      vertex 0.03 0.07 -0.05
+    endloop
+  endfacet
+  facet normal 3.58979e-09 0 -1
+    outer loop
+      vertex 0.03 -0.07 -0.05
+      vertex -0.04 -0.07 -0.05
+      vertex -0.04 0.07 -0.05
+    endloop
+  endfacet
+endsolid LIGGGHTS_STL_EXPORT

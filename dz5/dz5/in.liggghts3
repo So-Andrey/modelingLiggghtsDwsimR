@@ -1,0 +1,500 @@
+###################################Header for General commands#######################################################
+
+atom_style	granular		#Simulation of particles
+
+# multisphere
+# atom_modify defines how particles are stored in memory and how frequently sorting occurs, but map array generally gives the best performance for our purposes. The same is true for the communicate settings, which define how particle data is passed between processors.
+#
+#atom_modify	map array sort 0 0
+
+boundary	f f f			#fixed boundaries -> particles will be deleted if leaving the simulation box
+
+# SI units in LIGGGHTS
+# mass = kilograms
+# distance = meters
+# time = seconds
+# energy = Joules
+# velocity = meters/second
+# force = Newtons
+# torque = Newton-meters
+# temperature = Kelvin
+# pressure = Pascals
+# dynamic viscosity = Pascal*second
+# charge = Coulombs
+# dipole = Coulombs*meters
+# electric field = volts/meter
+# density = kilograms/meter^dim
+units		si
+
+communicate	single vel yes	#default
+
+# Specify how much processors used in x y z directions,
+# N.B. use more cpu in desired directions
+processors 2 1 1            
+
+
+newton		off				#default, disable Newton force
+
+#soft_particles yes          # not default, only for soft partcles
+#hard_particles yes          # not default, only for hard partcles
+
+###################################System variables##################################################################
+
+# Definition of boundaries (expanded)
+# in meters
+
+variable xmin equal -1.5
+variable xmax equal  1.5
+
+variable ymin equal -1.5
+variable ymax equal  2.5
+
+variable zmin equal -1.5
+variable zmax equal  1.5
+
+# Definition of the timestep
+# Timestep (keep < 20% T_Rayleigh
+#variable dt equal 1e-4			#timestep = 0.0001 second; Each iteration step represents 0.0001 seconds.
+variable dt  equal 1e-4			#timestep = 0.00001 second; Each iteration step represents 0.00001 seconds.
+#variable sec equal 1/${dt}		#timesteps in 1 second.
+
+
+
+
+###################################Specific variables for current simulation#########################################
+
+variable natoms equal 2 	#1 -> particle #2->pipe and screw??
+
+####variable for material properties####
+
+####Young Modulus####
+variable	youngmodulus1	equal 	5.e6		#Pa
+variable	youngmodulus2	equal 	5.e6		#Pa
+
+####Poission ratio####
+# Коэффициент Пуасона
+# По https://doi.org/10.1016/j.powtec.2018.12.072
+# 0.3
+variable 	poission1	equal	0.25
+variable 	poission2	equal	0.25
+
+####variable for contact properties####
+
+####coefficient of restitution####
+# между частицами
+# Коэффициент реституции 0.5
+# По https://doi.org/10.1016/j.powtec.2018.12.072
+# 0.1
+# https://doi.org/10.3390/agronomy12020424
+# PP - 0.65 PW - 0.5
+variable	CoR11	equal	0.1
+variable	CoR12	equal	0.1	
+variable	CoR21	equal	0.1
+variable	CoR22	equal	0.1
+
+####sliding friction coefficient####
+# 0.33
+# По https://doi.org/10.1016/j.powtec.2018.12.072
+# 0.5 - PP, 0.1 - WP
+# https://doi.org/10.3390/agronomy12020424 - измеренное пеллеты
+# PP - 0.5, particle-wall - 0.2
+variable	sf11	equal	0.6
+variable	sf12	equal	0.2
+variable	sf21	equal	0.2
+variable	sf22	equal	0.5
+
+####rolling friction coefficient####
+# 0.6
+# https://doi.org/10.3390/agronomy12020424 - измеренное пеллеты
+# PP - 0.05, PW - ???
+variable	rf11	equal	0.6
+variable	rf12	equal	0.1
+variable	rf21	equal	0.1
+variable	rf22	equal	0.6
+
+
+####variable for particle####
+
+#Number of particle radius
+variable	nradii	equal	2
+
+# particle radius
+# 3-6 mm diameter
+variable	radius1	equal	0.002	#m 
+variable	radius2	equal	0.003	#m
+
+variable	frac1	equal	0.8		#80%
+variable	frac2	equal	0.2		#20%
+
+variable	density	equal	900	#kg/m3
+
+
+
+
+####filling parameters####
+
+variable	filltime	equal	2		#seconds	#filltime = discharge time, we fill and discharge at bthe same time
+
+variable	fillmass	equal	0.1  	#kg for 60s; 25kg per min for 1500kg/h
+
+variable	fillmassrate	equal	${fillmass}/${filltime}	#kg/s
+
+# variable	fillmassrate	equal	0.5	#kg/s
+
+variable	fillsteps	equal	${filltime}/${dt}		#Transform time to iteration steps
+
+
+
+
+
+
+###################################Definition of simulationbox#######################################################
+
+region		reg block ${xmin} ${xmax} ${ymin} ${ymax} ${zmin} ${zmax} units box
+
+create_box	2 reg
+
+# In the absence of testing, set the skin size for neighbor list calculations to ~ 1 particle diameter. Setting
+# the neighbor list skin size too small leads to overly frequent recalculations of the neighbor list, while
+# setting it too large leads to huge memory requirements. The optimal setting is a balance between the
+# two and depends on the size of the particles, the density of the system, and the speed at which particles
+# are moving about. A single guideline for all cases is thus difficult to set, and ideally some testing should
+# be done to optimize the simulation
+#
+# If particles are within the skin distance (0.8e-4 here), they will be stored as neighbours. The skin distance is particularly important for particles of multiple sizes, and must be greater than d_lrg - r_lrg - r_sml (diameter of largest particle, radius of largest particle, radius of smallest particle) to ensure that particle contacts are correctly captured. Setting neigh_modify to delay 0 rebuilds the neighbour list every step, and is generally okay for performance.
+#
+#Default value for SI units is 0.001 m;
+# we’ve enlarged it here to a value equal to the
+# particle diameter to improve performance
+# In examples use 0.5 of radius
+#
+neighbor	0.002 bin		#default 0.001, 0.008 leeds to 4Gb memory partcles 0.003
+
+neigh_modify	delay 0		#default
+
+#################################Definition of the contact models####################################################
+# The non-linear Hertz contact model provides a good reproduction of granular suspension physics
+# With this model, the material properties defined earlier effectively define the elastic and damping coefficients (refer to the Hertz model documentation for full details). The tangential history option switches the calculation of tangential forces on, which emulates friction. pair_coeff * * simply states that the Hertz contant model should be appled to the interactions of all types, however this can be modified if desired.
+pair_style gran model hertz tangential history rolling_friction epsd2	#contact model
+
+pair_coeff	* *				#default
+
+# set configured timestep
+timestep ${dt}
+
+#Declaration of the integrator to use; always nve/sphere 
+#unless using multisphere particles
+fix		integrator all nve/sphere			#default
+
+#integrator for multisphere rigid bodies
+#fix		integrator all multisphere
+
+fix		gravi all gravity 9.81 vector 0.0 -1.0 0.0		#gravity of 9.81 m/s² in negative y direction
+
+
+###################################Definition of Material properties#################################################
+# When using multiple materials,
+# the properties for each material are specified
+# sequentially
+
+fix 		m1 all property/global youngsModulus peratomtype ${youngmodulus1} ${youngmodulus2}
+
+fix 		m2 all property/global poissonsRatio peratomtype ${poission1} ${poission2}
+
+# Comment [A8]: Statements to specify material
+# and interaction properties
+# Comment [A9]: When using N materials, the
+# interactions are specified by the value N followed by
+# a symmetric NxN matrix; note that the particle-particle and 
+# particle-wall friction coefficients are different
+#
+fix 		m3 all property/global coefficientRestitution peratomtypepair ${natoms} ${CoR11} ${CoR12} ${CoR21} ${CoR22}
+fix 		m4 all property/global coefficientFriction peratomtypepair ${natoms} ${sf11} ${sf12} ${sf21} ${sf22}
+fix 		m5 all property/global coefficientRollingFriction peratomtypepair ${natoms} ${rf11} ${rf12} ${rf21} ${rf22}
+
+# Add The finnie constant k in Eqn. (4.23) has to be specified as follows:
+# fix id all property/global k_finnie peratomtypepair n_atomtypes value_11 value_12 .. value_21 value_22 .. .
+# (value_ij=value for the finnie constant between atom type i and j; 
+# n_atomtypes is the number of atom types you want to use in your simulation)
+#
+fix         m6 all property/global k_finnie peratomtypepair ${natoms} 1.0 1.0 1.0 1.0
+
+
+
+###################################Generation and Loading of the Geometry .stl#######################################
+# 1st: it would be better to remesh your geometry, remove all unnecessary holes, phases, screws and so on, than save your CAD file as step file and load it e.g. in Netgen (a great opensource meshing tool). Than use meshing options and set maxsize=100 and min size=99 (values depends on size and unit system of your geometry !!. try different values but make sure min=max-1 !) this will give you nice equilateral triangles.
+#When you can't optimize your mesh here is the "trick" for element exclusion list:
+#1st run on single processor with:
+# fix cad1 all mesh/surface file CAD/fixed1.stl type 1 element_exclusion_list write blacklist_top.txt
+# fix wall all wall/gran model hertz tangential history cohesion off rolling_friction epsd2 mesh n_meshes 1 meshes cad1
+# run 1
+# this will generate a blacklist_top.txt file with the numbers of bad triangles
+#2nd run (is allowed to be a multiprocessor run)
+# fix cad1 all mesh/surface file CAD/fixed1.stl type 1 element_exclusion_list read blacklist_top.txt
+#
+# The exclusion list will remove triangle from your mesh, I guess this could lead to holes in your geometry ! Be carefull and have a deep look at the dump stl result file !
+
+#fix			cad 	all mesh/surface/stress file Exit1.stl 	type 2  scale 0.001	rotate axis 1. 0. 0. angle 0 curvature 0.01 wear finnie #curvature_tolerant yes load pipe
+# atom type (material type) of the wall imported from the STL file
+#
+#
+#
+
+fix			cad 	all mesh/surface/stress file ./meshes/box.stl type 2  scale 0.001	rotate axis 1. 0. 0. angle 0 &
+				  rotate axis 1. 0. 0. angle 0 &
+				  rotate axis 0. 1. 0. angle 0 &
+                  move -0.05 0.05 0.00 &
+                  curvature 0.01 wear finnie #curvature_tolerant yes load pipe
+
+fix     obstacle all mesh/surface/planar file ./meshes/insertion_face.stl type 2 scale 1.000 rotate axis 1. 0. 0. angle 0 & 
+					rotate axis 0. 1. 0. angle 90 &
+					rotate axis 1. 0. 0. angle 90 &
+					rotate axis 0. 0. 1. angle 0 &
+                    move -0.3 0.035 0.0015
+
+
+#fix			screw 	all mesh/surface/stress file Screw.stl type 2 scale 0.001  wear finnie  # add stress and wear calculations            # Load screw
+#fix			screw 	all mesh/surface/stress file Screw3.stl type 2 scale 0.001  curvature 0.01   wear finnie         # Load screw
+
+fix 		walls 	all wall/gran model hertz tangential history rolling_friction epsd2 mesh n_meshes 2 meshes cad obstacle
+
+
+#fix			Movescrew	all move/mesh mesh screw rotate origin 0 0 0 axis -1. 0. 0. period  ${screwPeriod}	#Rotation of screw
+
+
+###################################Generation and Insertion of the particles#########################################
+
+#
+# multisphere
+# !!! Only ONE multisphere allowed!!!
+#fix		pts1 all particletemplate/multisphere 11887 atom_type 1 density constant ${density} nspheres 5 ntry 1000000 spheres file data/wood1.multisphere scale 0.001 type 1
+# nspheres = obligatory keyword
+# nspheresvalue = number of spheres in the template (integer value)
+# ntry = obligatory keyword
+# ntryvalue: number of tries for Monte Carlo approach
+#
+#
+# Другой вариант добавления частиц
+#region of insertion
+#variable insrad equal 0.1
+#region      insReg cylinder z 0. 0. ${insrad} 0.0 0.1 units box
+
+# Ввод частиц и их параметров
+fix		pts1 all particletemplate/sphere 10487 atom_type 1 density constant ${density} radius constant ${radius1}	
+fix		pts2 all particletemplate/sphere 11887 atom_type 1 density constant ${density} radius constant ${radius2}	
+# multisphere
+#fix		pts1 all particletemplate/multisphere 17903 atom_type 1 density constant ${density} nspheres 64 ntry 1000000 spheres file data/wood2.multisphere scale 0.001 type 1
+
+fix 	pdd1 all particledistribution/discrete 32452867 ${nradii} pts1 ${frac1} pts2 ${frac2} 
+# multisphere
+#fix 	pdd1 all particledistribution/discrete 32452867 1 pts1 1 
+
+
+fix		ins_mesh all mesh/surface/planar file ./meshes/insertion_face.stl type 1 scale 1 rotate axis 1. 0. 0. angle 180 &
+                    move -0.08 0.05 0.0
+
+
+#fix ins all insert/rate/region seed 123457 distributiontemplate pdd1 nparticles 1000 particlerate 5000 insert_every 1000 overlapcheck yes region cyl ntry_mc 10000
+
+
+fix 	ins all insert/stream seed 86028157 distributiontemplate pdd1 &
+        mass ${fillmass} massrate ${fillmassrate} overlapcheck yes all_in yes vel constant 0 0 -0.20 &
+        insertion_face ins_mesh extrude_length 0.1
+# extrude to spesified lenght note that the extrude_length
+# defines the rate at which particles are inserted
+#
+
+# Второй вариант добавления частиц
+# fix ins all insert/pack seed 1001 distributiontemplate pdd1 insert_every once overlapcheck yes volumefraction_region 0.5 region insReg ntry_mc 10000
+
+		
+############################# Mass measure #################################
+
+fix     measure_mesh1 all mesh/surface/planar file ./meshes/insertion_face.stl type 1 scale 2.000 rotate axis 0. 1. 0. angle 180 &
+                    move -0.04 0.0 0.05 
+fix     measure1      all massflow/mesh mesh measure_mesh1 vec_side 0.0 0.0 -1.0 
+
+# Счетчик на выходе из бункера
+fix     measure_mesh1 all mesh/surface/planar file ./meshes/insertion_face.stl type 1 scale 2.000 rotate axis 0. 1. 0. angle 180 &
+                    move -0.04 0.0 0.05 
+fix     measure1      all massflow/mesh mesh measure_mesh1 vec_side 0.0 0.0 -1.0 
+
+# Счетчик на выходе из бункера (ИСПРАВЛЕНО: был input_mesh, должен быть output_mesh)
+fix     output_mesh all mesh/surface/planar file ./meshes/insertion_face.stl type 1 scale 2.000 &
+                    rotate axis 1. 0. 0. angle 20 &
+                    rotate axis 0. 1. 0. angle 0 &
+                    rotate axis 0. 0. 1. angle 0 &
+                    move -0.88 -0.37 0.75
+fix     output_flow all massflow/mesh mesh output_mesh vec_side 0.0 0.0 -1.0
+
+# Счетчик на входе в бункер (контрольный) (ИСПРАВЛЕНО: оставляем одно определение)
+fix     input_mesh all mesh/surface/planar file ./meshes/insertion_face.stl type 1 scale 1.000 &
+                    rotate axis 1. 0. 0. angle 90 &
+                    rotate axis 0. 1. 0. angle 0 &
+                    rotate axis 0. 0. 1. angle 105 &
+                    move -0.2 0.05 0.0056
+fix     input_flow all massflow/mesh mesh input_mesh vec_side -1.0 0.0 0.0
+
+#fix     measure_mesh2 all mesh/surface/planar file Insertionsface.stl type 1 scale 0.005 rotate axis 0. 1. 0. angle 90 &
+                    #move 1.2 0.0 0.6
+#fix     measure2      all massflow/mesh mesh measure_mesh2 vec_side 1.0 0.0 0.0 
+######################## Save mass measurements data ######################
+
+# 1st measurment point
+variable    mass_tot1       equal f_measure1[1] # Sum total mass has been passed [kg]
+variable    no_part1        equal f_measure1[2] # Sum total NoP has been passed [Particles]
+variable    mass_fl1        equal f_measure1[3] # actual mass flow rate [kg/s]
+variable    no_part_fl1     equal f_measure1[4] # actual particle flow rate [Particles/s]
+
+# 2nd measurment point
+#variable    mass_tot2       equal f_measure2[1] # Sum total mass has been passed [kg]
+#variable    no_part2        equal f_measure2[2] # Sum total NoP has been passed [Particles]
+#variable    mass_fl2        equal f_measure2[3] # actual mass flow rate [kg/s]
+#variable    no_part_fl2     equal f_measure2[4] # actual particle flow rate [Particles/s]
+
+# НОВЫЕ переменные для потоков
+variable    mass_out_total  equal f_output_flow[1]
+variable    particles_out   equal f_output_flow[2]
+variable    mass_out_rate   equal f_output_flow[3]
+variable    particles_out_rate equal f_output_flow[4]
+
+variable    mass_in_total   equal f_input_flow[1]
+variable    particles_in    equal f_input_flow[2]
+variable    mass_in_rate    equal f_input_flow[3]
+variable    particles_in_rate equal f_input_flow[4]
+
+# Расчетные показатели
+variable    efficiency      equal f_output_flow[1]/(f_input_flow[1]+1e-15)*100
+variable    mass_inside     equal f_input_flow[1]-f_output_flow[1]
+
+		
+###################################output settings, include total thermal energy
+compute       1 all erotate/sphere
+#thermo_style  custom step atoms ke c_1 vol pxx pyy pzz pxy pxz pyz f_screw[1] f_screw[2] f_screw[3] f_pipe[1] f_pipe[2] f_pipe[3] cpu cpuremain
+#
+#thermo_style  custom step atoms ke c_1 vol  f_ntk_exit[1] f_ntk_exit[2] f_ntk_exit[3] cpu cpuremain
+thermo_style  custom step atoms ke c_1 vol  cpu cpuremain
+thermo        5000   #How often to write thermodynamic quantities
+
+
+# Set options for
+# thermodynamics output; ‘norm’ normalizes output
+# on a per particle basis ; ‘lost ignore’ allows the
+# simulation to continue running if a particle is lost
+# from the simulation, which occurs when a particle
+# travels outside the specified domain limits; often,
+# this is a bad thing, as it indicates a system is losing
+# mass incorrectly; however, for this simulation (and
+# continuous flow processes in general), once we start
+# discharging particles from the hopper, we want to
+# eliminate the particles from the simulation in order
+# to speed it up
+#
+thermo_modify lost ignore norm no
+		
+
+###################################Dumping of the data for post-processing to visualize############################
+
+shell 	mkdir post
+
+#Definition of the dumptime
+
+#variable dumptime equal 0.01	# Every 0.05 s 1 image 
+variable dumptime equal 0.01	# Every 0.065 s 1 image 
+
+variable dumpstep equal ${dumptime}/${dt}	#Transform to iteration steps
+
+
+# write stl-forces
+#variable ForceXPipe  equal f_pipe[1]
+#variable ForceYPipe  equal f_pipe[2]
+#variable ForceZPipe  equal f_pipe[3]
+#variable TorqueXPipe equal f_pipe[4]
+#variable TorqueYPipe equal f_pipe[5]
+#variable TorqueZPipe equal f_pipe[6]
+#variable PosX       equal f_pipe[7]
+#variable PosY       equal f_pipe[8]
+#variable PosZ       equal f_pipe[9]
+
+#fix DumpTextPipe all print ${dumpstep} "${ForceXPipe} ${ForceYPipe} ${ForceZPipe} ${TorqueXPipe} ${TorqueYPipe} ${TorqueZPipe}" screen no title "Fx Fy Fz Tx Ty Tz" file post/force.Pipe.txt
+
+
+# write stl-forces
+#variable ForceXScrew  equal f_screw[1]
+#variable ForceYScrew  equal f_screw[2]
+#variable ForceZScrew  equal f_screw[3]
+#variable TorqueXScrew equal f_screw[4]
+#variable TorqueYScrew equal f_screw[5]
+#variable TorqueZScrew equal f_screw[6]
+#fix DumpTextScrew all print ${dumpstep} "${ForceXScrew} ${ForceYScrew} ${ForceZScrew} ${TorqueXScrew} ${TorqueYScrew} ${TorqueZScrew}" screen no title "Fx Fy Fz Tx Ty Tz" file post/force.Screw.txt
+
+run    1000
+# Mass data
+variable time equal step*${dt}
+#dump	dmpparticle all custom ${dumpstep} post/particles_*.liggghts id type x y z vx vy vz fx fy fz radius mass
+#
+dump	dmpparticle all custom/vtk ${dumpstep} post/particles_*.vtk id type x y z vx vy vz fx fy fz radius mass omegax omegay omegaz
+#dump	dmpparticle all custom ${dumpstep} post/particles_*.part id type x y z vx vy vz fx fy fz radius mass #omegax omegay omegaz
+# We dump stress vtk so, we can disable it
+#dump	dmppipe all mesh/stl ${dumpstep} post/pipe*.stl pipe 		#dump pipe		
+#dump    dumpExit  all mesh/gran/VTK ${dumpstep} post/ntk_exit_*.vtk stress wear ntk_exit
+dump    dumpcad  all mesh/vtk ${dumpstep} post/cad_*.vtk  stress wear cad
+
+dump	dmpobstacle all mesh/stl ${dumpstep} post/obstacle*.stl obstacle 		#dump measure_mesh1		
+#dump    dumpShiber  all mesh/vtk ${dumpstep} post/shiber_*.vtk  stress shiber
+# We dump stress vtk so, we can disable it
+#dump	dmpscrew	all	mesh/stl ${dumpstep} post/screw*.stl  screw #dump screw
+
+# Stress
+#dump    dumpscrew  all mesh/gran/VTK ${dumpstep} post/screw_*.vtk stress wear screw
+
+
+# Visualize measurement plane
+dump	dmpplane all mesh/stl ${dumpstep} post/measure1_plane*.stl measure_mesh1 		#dump measure_mesh1		
+
+dump dmpoutput all mesh/stl ${dumpstep} post/output_plane*.stl output_mesh
+dump dmpinput all mesh/stl ${dumpstep} post/input_plane*.stl input_mesh
+
+# Do write file
+variable writestep equal ${dumpstep}/10
+# 1st
+fix measoutput1 all print ${writestep} "${time},${mass_tot1},${no_part1},${mass_fl1},${no_part_fl1}" screen no  title "Time,mass_tot1,no_part1,mass_fl1,no_part_fl1" file post/measurements1.csv   
+# 2nd
+#fix measoutput2 all print ${writestep} "${time},${mass_tot2},${no_part2},${mass_fl2},${no_part_fl2}" screen no  title "Time,mass_tot2,no_part2,mass_fl2,no_part_fl2" file post/measurements2.csv   #
+####################################RUN the simulation filling and discharge###########################################################
+
+
+
+# Periodically calculate estimations of the Rayleigh- and Hertz time dt_r and dt_h for a granular system every ‘nevery’ time-steps.
+
+# Вывод данных в CSV файлы
+variable csv_step equal 100  # Запись каждые 100 шагов
+
+# Объединенный файл со всеми данными (самый удобный!)
+fix flow_data all print ${csv_step} "${time},${mass_in_total},${mass_in_rate},${particles_in},${particles_in_rate},${mass_out_total},${mass_out_rate},${particles_out},${particles_out_rate},${efficiency},${mass_inside}" screen no title "Time[s],MassInTotal[kg],MassInRate[kg/s],ParticlesIn,ParticlesInRate[1/s],MassOutTotal[kg],MassOutRate[kg/s],ParticlesOut,ParticlesOutRate[1/s],Efficiency[%],MassInside[kg]" file post/flow_summary.csv
+	
+fix ts_check all check/timestep/gran 1000 0.1 0.1
+
+#
+run 1500
+# run    		${fillsteps}
+
+print "=============================="
+print "========= Moving ==========="
+print "=============================="
+
+# unfix obstacle
+
+fix move_obs all move/mesh mesh obstacle linear 0.2 0.0 0. 
+
+run 5000
+
+print "=============================="
+print "=======End Moving =========="
+print "=============================="
+
+unfix move_obs
+
+run 5000
+# run    		${fillsteps}
+

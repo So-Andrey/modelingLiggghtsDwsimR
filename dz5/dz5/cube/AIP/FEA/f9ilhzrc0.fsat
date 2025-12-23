@@ -1,0 +1,576 @@
+22700 0 2 4           
+33 Autodesk Inventor 26.0.15300.0000 20 ASM 227.1.0.65535 NT 24 Mon Dec  1 10:36:55 2025 
+10 9.999999999999999547e-07 1.000000000000000036e-10 
+asmheader $-1 -1 @13 227.1.0.65535 #
+body $2 -1 $-1 $3 $-1 $-1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $4 $-1 $1 copy keep_all ignore copy @13 BODY_TYPE_FEA 1 #
+lump $5 0 $-1 $-1 $6 $1 #
+string_attrib-name_attrib-gen-attrib $-1 -1 $7 $2 $1 keep keep_kept ignore copy @17 ATTRIB_XACIS_NAME @8 cube.ipt #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $8 $-1 $3 keep keep_kept ignore copy @27 ADSK_FEATURE_TREE_REFERENCE 1 #
+shell $-1 -1 $-1 $-1 $-1 $9 $-1 $3 #
+DXID-attrib $-1 -1 $-1 $4 $1 @18 ASM_BODY_FROM_STEP @83 38AE35B2249A7F4147F33371AD71F72C815A910E|:|E11C9C7DED75ED87865EE9817EA4CE62F95F43D9 #
+pid_name-sg-attrib $-1 -1 $-1 $5 $3 @7 unknown 1764574615 57 1 #
+face $10 134 $-1 $11 $12 $6 $-1 $13 reversed single #
+pid_name-sg-attrib $-1 -1 $14 $-1 $9 @7 unknown 1764574615 126 1 #
+face $15 1 $-1 $16 $17 $6 $-1 $13 reversed single #
+loop $18 59 $-1 $-1 $19 $9 #
+cone-surface $-1 -1 $-1 0 0 0 0 1 0 1.5 -0 0 1 I I 0 1 1.5 forward I I I I #
+DXID-attrib $-1 -1 $20 $10 $9 @18 ASM_FACE_FROM_STEP @8 cube-208 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $21 $-1 $11 copy keep_kept ignore copy @10 FAMILY_KID 1 #
+face $22 2 $-1 $23 $24 $6 $-1 $25 reversed single #
+loop $26 128 $-1 $-1 $27 $11 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $12 @7 unknown 1764574615 60 1 #
+coedge $28 125 $-1 $29 $30 $27 $31 reversed $12 0 $-1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $32 $14 $9 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 1 #
+fmesh-eye-attrib $-1 -1 $33 $15 $11 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $34 $-1 $16 copy keep_kept ignore copy @10 FAMILY_KID 2 #
+face $35 3 $-1 $36 $37 $6 $-1 $38 reversed single #
+loop $39 61 $-1 $-1 $40 $16 #
+plane-surface $-1 -1 $-1 -4.800000000000000711 10 4.800000000000000711 -1 0 0 0 0 -0.1000000000000000056 forward_v I I I I #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $17 @7 unknown 1764574615 138 1 #
+coedge $41 129 $-1 $42 $43 $19 $31 forward $17 0 $-1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $19 @7 unknown 1764574615 133 1 #
+coedge $44 135 $-1 $45 $19 $46 $47 reversed $12 0 $-1 #
+coedge $48 127 $-1 $19 $49 $50 $51 reversed $12 0 $-1 #
+edge $52 143 $-1 $53 0 $54 0.2666666666666659968 $27 $55 forward @7 unknown #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $-1 $20 $9 copy keep_kept ignore copy @10 FAMILY_KID 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $56 $21 $11 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 1 #
+fmesh-eye-attrib $-1 -1 $57 $22 $16 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $58 $-1 $23 copy keep_kept ignore copy @10 FAMILY_KID 3 #
+face $59 4 $-1 $60 $61 $6 $-1 $62 reversed single #
+loop $63 66 $-1 $-1 $64 $23 #
+plane-surface $-1 -1 $-1 4.800000000000000711 10 4.800000000000000711 0 0 1 -0.1000000000000000056 0 0 forward_v I I I I #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $24 @7 unknown 1764574615 62 1 #
+coedge $65 62 $-1 $66 $67 $68 $69 reversed $24 0 $-1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $27 @7 unknown 1764574615 139 1 #
+coedge $70 137 $-1 $71 $27 $72 $73 reversed $17 0 $-1 #
+coedge $74 131 $-1 $27 $75 $76 $77 reversed $17 0 $-1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $29 @7 unknown 1764574615 134 1 #
+coedge $78 60 $-1 $79 $29 $80 $81 reversed $12 0 $-1 #
+coedge $82 141 $-1 $76 $80 $29 $47 forward $83 0 $-1 #
+edge $84 144 $-1 $85 -1.570796326794896558 $53 0 $29 $86 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $30 @7 unknown 1764574615 137 1 #
+coedge $87 136 $-1 $30 $79 $88 $89 reversed $12 0 $-1 #
+coedge $90 132 $-1 $88 $72 $30 $51 forward $91 0 $-1 #
+edge $92 147 $-1 $54 0 $93 1.570796326794896558 $30 $94 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $31 @7 unknown 1764574615 150 1 #
+vertex $95 152 $-1 $77 0 $96 #
+vertex $97 151 $-1 $51 0 $98 #
+straight-curve $-1 -1 $-1 1.5 0 0 0 1.5 0 F 0 F 0.2666666666666659968 #
+pid_name-sg-attrib $-1 -1 $99 $33 $11 @7 Invento 1764574615 1 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $100 $34 $16 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 2 #
+fmesh-eye-attrib $-1 -1 $101 $35 $23 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $102 $-1 $36 copy keep_kept ignore copy @10 FAMILY_KID 4 #
+face $103 5 $-1 $104 $105 $6 $-1 $106 reversed single #
+loop $107 71 $-1 $-1 $108 $36 #
+plane-surface $-1 -1 $-1 4.800000000000000711 10 -4.800000000000000711 1 0 0 -0 0 0.1000000000000000056 forward_v I I I I #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $37 @7 unknown 1764574615 67 1 #
+coedge $109 67 $-1 $110 $111 $112 $113 reversed $37 0 $-1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $40 @7 unknown 1764574615 63 1 #
+coedge $114 63 $-1 $115 $40 $111 $116 forward $24 0 $-1 #
+coedge $117 65 $-1 $40 $115 $118 $119 reversed $24 0 $-1 #
+coedge $120 114 $-1 $121 $112 $40 $69 forward $122 0 $-1 #
+edge $123 15 $-1 $124 -2.400000000000000355 $125 7.200000000000001066 $40 $126 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $42 @7 unknown 1764574615 140 1 #
+coedge $127 58 $-1 $128 $42 $129 $130 reversed $17 0 $-1 #
+coedge $131 139 $-1 $50 $129 $42 $73 forward $91 0 $-1 #
+edge $132 148 $-1 $133 -1.570796326794896558 $54 0 $42 $94 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $43 @7 unknown 1764574615 143 1 #
+coedge $134 138 $-1 $43 $128 $135 $136 reversed $17 0 $-1 #
+coedge $137 133 $-1 $135 $46 $43 $77 forward $83 0 $-1 #
+edge $138 150 $-1 $53 0 $139 1.570796326794896558 $43 $86 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $45 @7 unknown 1764574615 61 1 #
+coedge $140 126 $-1 $49 $45 $128 $141 forward $12 0 $-1 #
+coedge $142 124 $-1 $46 $135 $45 $81 forward $83 0 $-1 #
+edge $143 14 $-1 $144 -3.141592653589793116 $85 -1.570796326794896558 $45 $86 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $46 @7 unknown 1764574615 147 1 #
+loop $145 123 $-1 $-1 $80 $146 #
+pid_name-sg-attrib $-1 -1 $147 $-1 $47 @7 unknown 1764574615 151 1 #
+vertex $148 153 $-1 $47 0 $149 #
+ellipse-curve $-1 -1 $-1 0 0 0 0 1 0 1.5 -0 0 1 I I #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $49 @7 unknown 1764574615 136 1 #
+coedge $150 140 $-1 $129 $50 $49 $89 forward $91 0 $-1 #
+edge $151 146 $-1 $93 1.570796326794896558 $152 3.141592653589793116 $49 $94 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $50 @7 unknown 1764574615 145 1 #
+loop $153 86 $-1 $-1 $129 $104 #
+pid_name-sg-attrib $-1 -1 $154 $-1 $51 @7 unknown 1764574615 154 1 #
+vertex $155 154 $-1 $89 0 $156 #
+ellipse-curve $-1 -1 $-1 0 0.399999999999999023 0 0 -1 0 1.5 0 0 1 I I #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $53 @7 unknown 1764574615 128 1 #
+point $-1 -1 $-1 1.5 0 0 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $54 @7 unknown 1764574615 127 1 #
+point $-1 -1 $-1 1.5 0.399999999999999023 0 #
+DXID-attrib $-1 -1 $-1 $56 $11 @18 ASM_FACE_FROM_STEP @8 cube-208 #
+pid_name-sg-attrib $-1 -1 $157 $57 $16 @7 Invento 1764574615 2 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $158 $58 $23 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 3 #
+fmesh-eye-attrib $-1 -1 $159 $59 $36 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $160 $-1 $60 copy keep_kept ignore copy @10 FAMILY_KID 5 #
+face $161 6 $-1 $162 $163 $6 $-1 $164 reversed single #
+loop $165 76 $-1 $-1 $166 $60 #
+plane-surface $-1 -1 $-1 -4.800000000000000711 10 -4.800000000000000711 0 0 -1 0.1000000000000000056 0 0 forward_v I I I I #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $61 @7 unknown 1764574615 72 1 #
+coedge $167 72 $-1 $168 $169 $170 $171 reversed $61 0 $-1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $64 @7 unknown 1764574615 68 1 #
+coedge $172 68 $-1 $173 $64 $169 $174 forward $37 0 $-1 #
+coedge $175 70 $-1 $64 $173 $66 $116 reversed $37 0 $-1 #
+coedge $176 117 $-1 $68 $170 $64 $113 forward $122 0 $-1 #
+edge $177 19 $-1 $178 -2.400000000000000355 $124 7.200000000000001066 $64 $179 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $66 @7 unknown 1764574615 64 1 #
+coedge $180 64 $-1 $67 $66 $181 $182 forward $24 0 $-1 #
+edge $183 16 $-1 $124 0 $184 9.600000000000001421 $66 $185 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $67 @7 unknown 1764574615 66 1 #
+coedge $186 78 $-1 $187 $166 $67 $119 forward $105 0 $-1 #
+edge $188 18 $-1 $125 0 $189 9.600000000000001421 $67 $190 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $68 @7 unknown 1764574615 115 1 #
+coedge $191 115 $-1 $170 $68 $166 $192 forward $122 0 $-1 #
+loop $193 113 $-1 $-1 $68 $194 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $195 $-1 $69 copy keep_kept ignore copy @10 FAMILY_KID 15 #
+vertex $196 42 $-1 $69 0 $197 #
+vertex $198 41 $-1 $69 1 $199 #
+straight-curve $-1 -1 $-1 -4.800000000000000711 10 2.400000000000000355 0 0 -1 F -2.400000000000000355 F 7.200000000000001066 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $71 @7 unknown 1764574615 59 1 #
+coedge $200 130 $-1 $75 $71 $79 $141 reversed $17 0 $-1 #
+coedge $201 87 $-1 $72 $88 $71 $130 forward $91 0 $-1 #
+edge $202 13 $-1 $152 -3.141592653589793116 $133 -1.570796326794896558 $71 $94 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $72 @7 unknown 1764574615 144 1 #
+pid_name-sg-attrib $-1 -1 $203 $-1 $73 @7 unknown 1764574615 155 1 #
+vertex $204 155 $-1 $73 0 $205 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $75 @7 unknown 1764574615 142 1 #
+coedge $206 142 $-1 $80 $76 $75 $136 forward $83 0 $-1 #
+edge $207 149 $-1 $139 1.570796326794896558 $144 3.141592653589793116 $75 $86 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $76 @7 unknown 1764574615 148 1 #
+pid_name-sg-attrib $-1 -1 $208 $-1 $77 @7 unknown 1764574615 157 1 #
+vertex $209 156 $-1 $136 0 $210 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $79 @7 unknown 1764574615 135 1 #
+edge $211 145 $-1 $144 0 $152 0.2666666666666659968 $79 $212 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $80 @7 unknown 1764574615 125 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $213 $-1 $81 copy keep_kept ignore copy @10 FAMILY_KID 14 #
+vertex $214 40 $-1 $81 0 $215 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $83 @7 unknown 1764574615 124 1 #
+face $216 12 $-1 $-1 $217 $6 $-1 $218 reversed single #
+DXID-attrib $-1 -1 $219 $84 $47 @18 ASM_EDGE_FROM_STEP @3 126 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $85 @7 unknown 1764574615 129 1 #
+point $-1 -1 $-1 9.184850993605148438e-17 0 1.5 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $88 @7 unknown 1764574615 146 1 #
+pid_name-sg-attrib $-1 -1 $220 $-1 $89 @7 unknown 1764574615 153 1 #
+vertex $221 39 $-1 $130 0 $222 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $91 @7 unknown 1764574615 87 1 #
+DXID-attrib $-1 -1 $223 $92 $51 @18 ASM_EDGE_FROM_STEP @3 128 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $93 @7 unknown 1764574615 130 1 #
+point $-1 -1 $-1 9.184850993605148438e-17 0.399999999999999023 1.5 #
+DXID-attrib $-1 -1 $-1 $100 $16 @18 ASM_FACE_FROM_STEP @8 cube-209 #
+pid_name-sg-attrib $-1 -1 $224 $101 $23 @7 Invento 1764574615 3 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $225 $102 $36 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 4 #
+fmesh-eye-attrib $-1 -1 $226 $103 $60 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $227 $-1 $104 copy keep_kept ignore copy @10 FAMILY_KID 6 #
+face $228 7 $-1 $229 $230 $6 $-1 $231 forward single #
+loop $232 81 $-1 $91 $233 $104 #
+plane-surface $-1 -1 $-1 0 0.399999999999999023 0 0 -1 0 0 0 -0.1000000000000000056 forward_v I I I I #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $105 @7 unknown 1764574615 77 1 #
+coedge $234 77 $-1 $118 $235 $121 $192 reversed $105 0 $-1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $108 @7 unknown 1764574615 73 1 #
+coedge $236 73 $-1 $237 $108 $235 $238 forward $61 0 $-1 #
+coedge $239 75 $-1 $108 $237 $110 $174 reversed $61 0 $-1 #
+coedge $240 116 $-1 $112 $121 $108 $171 forward $122 0 $-1 #
+edge $241 22 $-1 $242 -2.400000000000000355 $178 7.200000000000001066 $108 $243 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $110 @7 unknown 1764574615 69 1 #
+coedge $244 69 $-1 $111 $110 $245 $246 forward $37 0 $-1 #
+edge $247 20 $-1 $178 0 $248 9.600000000000001421 $110 $249 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $111 @7 unknown 1764574615 71 1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $112 @7 unknown 1764574615 118 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $250 $-1 $113 copy keep_kept ignore copy @10 FAMILY_KID 19 #
+vertex $251 45 $-1 $113 0 $252 #
+straight-curve $-1 -1 $-1 2.400000000000000355 10 4.800000000000000711 -1 0 0 F -2.400000000000000355 F 7.200000000000001066 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $115 @7 unknown 1764574615 65 1 #
+coedge $253 83 $-1 $245 $233 $115 $182 reversed $163 0 $-1 #
+edge $254 17 $-1 $184 -9.600000000000001421 $189 0 $115 $255 forward @7 unknown #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $256 $-1 $116 copy keep_kept ignore copy @10 FAMILY_KID 16 #
+vertex $257 43 $-1 $116 1 $258 #
+straight-curve $-1 -1 $-1 -4.800000000000000711 10 4.800000000000000711 0 -1 0 F 0 F 9.600000000000001421 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $118 @7 unknown 1764574615 79 1 #
+coedge $259 79 $-1 $235 $118 $233 $260 forward $105 0 $-1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $261 $-1 $119 copy keep_kept ignore copy @10 FAMILY_KID 18 #
+vertex $262 44 $-1 $182 1 $263 #
+straight-curve $-1 -1 $-1 -4.800000000000000711 10 -4.800000000000000711 0 -1 0 F 0 F 9.600000000000001421 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $121 @7 unknown 1764574615 116 1 #
+edge $264 25 $-1 $125 -2.400000000000000355 $242 7.200000000000001066 $166 $265 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $122 @7 unknown 1764574615 114 1 #
+face $266 11 $-1 $146 $267 $6 $-1 $268 forward single #
+ptlist-eye-attrib $-1 -1 $269 $123 $69 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $270 $-1 $124 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 41 #
+point $-1 -1 $-1 -4.800000000000000711 10 4.800000000000000711 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $271 $-1 $125 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 42 #
+point $-1 -1 $-1 -4.800000000000000711 10 -4.800000000000000711 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $128 @7 unknown 1764574615 141 1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $129 @7 unknown 1764574615 88 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $272 $-1 $130 copy keep_kept ignore copy @10 FAMILY_KID 13 #
+DXID-attrib $-1 -1 $273 $132 $73 @18 ASM_EDGE_FROM_STEP @3 128 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $133 @7 unknown 1764574615 131 1 #
+point $-1 -1 $-1 9.184850993605148438e-17 0.399999999999999023 -1.5 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $135 @7 unknown 1764574615 149 1 #
+pid_name-sg-attrib $-1 -1 $274 $-1 $136 @7 unknown 1764574615 156 1 #
+DXID-attrib $-1 -1 $275 $138 $77 @18 ASM_EDGE_FROM_STEP @3 126 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $139 @7 unknown 1764574615 132 1 #
+point $-1 -1 $-1 9.184850993605148438e-17 0 -1.5 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $141 @7 unknown 1764574615 152 1 #
+straight-curve $-1 -1 $-1 -1.5 0 1.836970198721029688e-16 0 1.5 0 F 0 F 0.2666666666666659968 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $276 $143 $81 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 14 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $277 $-1 $144 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 40 #
+point $-1 -1 $-1 -1.5 0 1.836970198721030181e-16 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $278 $-1 $146 copy keep_kept ignore copy @10 FAMILY_KID 12 #
+loop $279 118 $-1 $83 $280 $146 #
+plane-surface $-1 -1 $-1 0 0 0 0 1 0 0 0 0.1000000000000000056 forward_v I I I I #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $281 $147 $47 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 14 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $282 $151 $89 copy keep_kept ignore copy @10 FAMILY_KID 13 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $283 $-1 $152 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 39 #
+point $-1 -1 $-1 -1.5 0.399999999999999023 -1.836970198721030181e-16 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $284 $154 $51 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 13 #
+DXID-attrib $-1 -1 $-1 $158 $23 @18 ASM_FACE_FROM_STEP @8 cube-210 #
+pid_name-sg-attrib $-1 -1 $285 $159 $36 @7 Invento 1764574615 4 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $286 $160 $60 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 5 #
+fmesh-eye-attrib $-1 -1 $287 $161 $104 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $288 $-1 $162 copy keep_kept ignore copy @10 FAMILY_KID 7 #
+face $289 8 $-1 $290 $291 $6 $-1 $292 forward single #
+loop $293 88 $-1 $-1 $294 $162 #
+plane-surface $-1 -1 $-1 5 0 5 1 0 0 0 0 -0.1000000000000000056 forward_v I I I I #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $163 @7 unknown 1764574615 82 1 #
+coedge $295 82 $-1 $181 $296 $187 $260 reversed $163 0 $-1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $166 @7 unknown 1764574615 78 1 #
+coedge $297 80 $-1 $166 $187 $168 $238 reversed $105 0 $-1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $168 @7 unknown 1764574615 74 1 #
+coedge $298 74 $-1 $169 $168 $296 $299 forward $61 0 $-1 #
+edge $300 23 $-1 $242 0 $301 9.600000000000001421 $168 $302 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $169 @7 unknown 1764574615 76 1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $170 @7 unknown 1764574615 117 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $303 $-1 $171 copy keep_kept ignore copy @10 FAMILY_KID 22 #
+vertex $304 47 $-1 $171 0 $305 #
+straight-curve $-1 -1 $-1 4.800000000000000711 10 -2.400000000000000355 0 0 1 F -2.400000000000000355 F 7.200000000000001066 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $173 @7 unknown 1764574615 70 1 #
+coedge $306 84 $-1 $296 $181 $173 $246 reversed $163 0 $-1 #
+edge $307 21 $-1 $248 -9.600000000000001421 $184 0 $173 $308 forward @7 unknown #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $309 $-1 $174 copy keep_kept ignore copy @10 FAMILY_KID 20 #
+vertex $310 46 $-1 $174 1 $311 #
+straight-curve $-1 -1 $-1 4.800000000000000711 10 4.800000000000000711 0 -1 0 F 0 F 9.600000000000001421 #
+ptlist-eye-attrib $-1 -1 $312 $177 $113 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $313 $-1 $178 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 45 #
+point $-1 -1 $-1 4.800000000000000711 10 4.800000000000000711 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $181 @7 unknown 1764574615 84 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $314 $-1 $182 copy keep_kept ignore copy @10 FAMILY_KID 17 #
+straight-curve $-1 -1 $-1 -4.800000000000000711 0.399999999999999023 -4.800000000000000711 0 0 -1 F -9.600000000000001421 F 0 #
+ptlist-eye-attrib $-1 -1 $315 $183 $116 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $316 $-1 $184 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 43 #
+point $-1 -1 $-1 -4.800000000000000711 0.399999999999999023 4.800000000000000711 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $187 @7 unknown 1764574615 80 1 #
+edge $317 26 $-1 $189 -9.600000000000001421 $301 0 $187 $318 forward @7 unknown #
+ptlist-eye-attrib $-1 -1 $319 $188 $119 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $320 $-1 $189 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 44 #
+point $-1 -1 $-1 -4.800000000000000711 0.399999999999999023 -4.800000000000000711 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $321 $-1 $192 copy keep_kept ignore copy @10 FAMILY_KID 25 #
+straight-curve $-1 -1 $-1 -2.400000000000000355 10 -4.800000000000000711 1 0 0 F -2.400000000000000355 F 7.200000000000001066 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $322 $-1 $194 copy keep_kept ignore copy @10 FAMILY_KID 11 #
+loop $323 108 $-1 $122 $324 $194 #
+plane-surface $-1 -1 $-1 0 10 0 0 1 0 0 0 0.1000000000000000056 forward_v I I I I #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $325 $195 $69 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 15 #
+pid_name-sg-attrib $-1 -1 $-1 $196 $124 @7 Invento 1764574615 41 1 #
+pid_name-sg-attrib $-1 -1 $-1 $198 $125 @7 Invento 1764574615 42 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $326 $202 $130 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 13 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $327 $203 $73 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 13 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $328 $207 $136 copy keep_kept ignore copy @10 FAMILY_KID 14 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $329 $208 $77 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 14 #
+pid_name-sg-attrib $-1 -1 $330 $213 $81 @7 Invento 1764574615 14 1 #
+pid_name-sg-attrib $-1 -1 $-1 $214 $144 @7 Invento 1764574615 40 1 #
+fmesh-eye-attrib $-1 -1 $331 $216 $146 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $217 @7 unknown 1764574615 119 1 #
+coedge $332 119 $-1 $333 $334 $335 $336 reversed $217 0 $-1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $-1 $219 $47 copy keep_kept ignore copy @10 FAMILY_KID 14 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $337 $220 $89 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 13 #
+pid_name-sg-attrib $-1 -1 $-1 $221 $152 @7 Invento 1764574615 39 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $-1 $223 $51 copy keep_kept ignore copy @10 FAMILY_KID 13 #
+DXID-attrib $-1 -1 $-1 $225 $36 @18 ASM_FACE_FROM_STEP @8 cube-211 #
+pid_name-sg-attrib $-1 -1 $338 $226 $60 @7 Invento 1764574615 5 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $339 $227 $104 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 6 #
+fmesh-eye-attrib $-1 -1 $340 $228 $162 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $341 $-1 $229 copy keep_kept ignore copy @10 FAMILY_KID 8 #
+face $342 9 $-1 $343 $344 $6 $-1 $345 forward single #
+loop $346 93 $-1 $-1 $347 $229 #
+plane-surface $-1 -1 $-1 -5 0 5 0 0 1 0.1000000000000000056 0 0 forward_v I I I I #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $230 @7 unknown 1764574615 89 1 #
+coedge $348 89 $-1 $349 $350 $333 $351 forward $230 0 $-1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $233 @7 unknown 1764574615 83 1 #
+coedge $352 85 $-1 $233 $245 $237 $299 reversed $163 0 $-1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $235 @7 unknown 1764574615 81 1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $237 @7 unknown 1764574615 75 1 #
+edge $353 24 $-1 $301 -9.600000000000001421 $248 0 $237 $354 forward @7 unknown #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $355 $-1 $238 copy keep_kept ignore copy @10 FAMILY_KID 23 #
+vertex $356 48 $-1 $238 1 $357 #
+straight-curve $-1 -1 $-1 4.800000000000000711 10 -4.800000000000000711 0 -1 0 F 0 F 9.600000000000001421 #
+ptlist-eye-attrib $-1 -1 $358 $241 $171 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $359 $-1 $242 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 47 #
+point $-1 -1 $-1 4.800000000000000711 10 -4.800000000000000711 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $245 @7 unknown 1764574615 85 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $360 $-1 $246 copy keep_kept ignore copy @10 FAMILY_KID 21 #
+straight-curve $-1 -1 $-1 -4.800000000000000711 0.399999999999999023 4.800000000000000711 -1 0 0 F -9.600000000000001421 F 0 #
+ptlist-eye-attrib $-1 -1 $361 $247 $174 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $362 $-1 $248 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 46 #
+point $-1 -1 $-1 4.800000000000000711 0.399999999999999023 4.800000000000000711 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $363 $250 $113 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 19 #
+pid_name-sg-attrib $-1 -1 $-1 $251 $178 @7 Invento 1764574615 45 1 #
+ptlist-eye-attrib $-1 -1 $364 $254 $182 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $365 $256 $116 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 16 #
+pid_name-sg-attrib $-1 -1 $-1 $257 $184 @7 Invento 1764574615 43 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $366 $-1 $260 copy keep_kept ignore copy @10 FAMILY_KID 26 #
+straight-curve $-1 -1 $-1 4.800000000000000711 0.399999999999999023 -4.800000000000000711 1 0 0 F -9.600000000000001421 F 0 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $367 $261 $119 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 18 #
+pid_name-sg-attrib $-1 -1 $-1 $262 $189 @7 Invento 1764574615 44 1 #
+ptlist-eye-attrib $-1 -1 $368 $264 $192 #
+fmesh-eye-attrib $-1 -1 $369 $266 $194 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $267 @7 unknown 1764574615 109 1 #
+coedge $370 109 $-1 $371 $372 $373 $374 forward $267 0 $-1 #
+pid_name-sg-attrib $-1 -1 $375 $269 $69 @7 Invento 1764574615 15 1 #
+pid_name-sg-attrib $-1 -1 $376 $272 $130 @7 Invento 1764574615 13 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $-1 $273 $73 copy keep_kept ignore copy @10 FAMILY_KID 13 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $377 $274 $136 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 14 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $-1 $275 $77 copy keep_kept ignore copy @10 FAMILY_KID 14 #
+DXID-attrib $-1 -1 $-1 $276 $81 @18 ASM_EDGE_FROM_STEP @3 126 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $378 $278 $146 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 12 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $280 @7 unknown 1764574615 120 1 #
+coedge $379 120 $-1 $380 $280 $294 $351 reversed $217 0 $-1 #
+coedge $381 122 $-1 $280 $380 $382 $383 reversed $217 0 $-1 #
+coedge $384 104 $-1 $385 $386 $280 $336 forward $387 0 $-1 #
+edge $388 37 $-1 $389 0 $390 10 $335 $391 forward @7 unknown #
+DXID-attrib $-1 -1 $-1 $282 $89 @18 ASM_EDGE_FROM_STEP @3 128 #
+DXID-attrib $-1 -1 $-1 $286 $60 @18 ASM_FACE_FROM_STEP @8 cube-212 #
+pid_name-sg-attrib $-1 -1 $392 $287 $104 @7 Invento 1764574615 6 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $393 $288 $162 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 7 #
+fmesh-eye-attrib $-1 -1 $394 $289 $229 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $395 $-1 $290 copy keep_kept ignore copy @10 FAMILY_KID 9 #
+face $396 10 $-1 $194 $387 $6 $-1 $397 forward single #
+loop $398 98 $-1 $-1 $382 $290 #
+plane-surface $-1 -1 $-1 -5 0 -5 -1 0 0 0 0 0.1000000000000000056 forward_v I I I I #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $291 @7 unknown 1764574615 94 1 #
+coedge $399 94 $-1 $400 $401 $380 $402 forward $291 0 $-1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $294 @7 unknown 1764574615 90 1 #
+coedge $403 90 $-1 $404 $294 $386 $405 forward $230 0 $-1 #
+coedge $406 92 $-1 $294 $404 $400 $407 reversed $230 0 $-1 #
+edge $408 27 $-1 $409 0 $389 10 $294 $410 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $296 @7 unknown 1764574615 86 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $411 $-1 $299 copy keep_kept ignore copy @10 FAMILY_KID 24 #
+straight-curve $-1 -1 $-1 4.800000000000000711 0.399999999999999023 4.800000000000000711 0 0 1 F -9.600000000000001421 F 0 #
+ptlist-eye-attrib $-1 -1 $412 $300 $238 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $413 $-1 $301 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 48 #
+point $-1 -1 $-1 4.800000000000000711 0.399999999999999023 -4.800000000000000711 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $414 $303 $171 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 22 #
+pid_name-sg-attrib $-1 -1 $-1 $304 $242 @7 Invento 1764574615 47 1 #
+ptlist-eye-attrib $-1 -1 $415 $307 $246 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $416 $309 $174 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 20 #
+pid_name-sg-attrib $-1 -1 $-1 $310 $248 @7 Invento 1764574615 46 1 #
+pid_name-sg-attrib $-1 -1 $417 $312 $113 @7 Invento 1764574615 19 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $418 $314 $182 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 17 #
+pid_name-sg-attrib $-1 -1 $419 $315 $116 @7 Invento 1764574615 16 1 #
+ptlist-eye-attrib $-1 -1 $420 $317 $260 #
+pid_name-sg-attrib $-1 -1 $421 $319 $119 @7 Invento 1764574615 18 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $422 $321 $192 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 25 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $423 $322 $194 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 11 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $324 @7 unknown 1764574615 110 1 #
+coedge $424 110 $-1 $425 $324 $426 $427 forward $267 0 $-1 #
+coedge $428 112 $-1 $324 $425 $404 $429 forward $267 0 $-1 #
+coedge $430 106 $-1 $386 $385 $324 $374 reversed $387 0 $-1 #
+edge $431 38 $-1 $432 0 $433 10 $373 $434 forward @7 unknown #
+DXID-attrib $-1 -1 $-1 $325 $69 @18 ASM_EDGE_FROM_STEP @3 129 #
+DXID-attrib $-1 -1 $-1 $326 $130 @18 ASM_EDGE_FROM_STEP @3 128 #
+DXID-attrib $-1 -1 $-1 $328 $136 @18 ASM_EDGE_FROM_STEP @3 126 #
+pid_name-sg-attrib $-1 -1 $435 $331 $146 @7 Invento 1764574615 12 1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $333 @7 unknown 1764574615 121 1 #
+coedge $436 121 $-1 $334 $333 $347 $402 reversed $217 0 $-1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $334 @7 unknown 1764574615 123 1 #
+coedge $437 99 $-1 $438 $439 $334 $383 forward $344 0 $-1 #
+edge $440 34 $-1 $390 0 $441 10 $382 $442 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $335 @7 unknown 1764574615 105 1 #
+coedge $443 105 $-1 $373 $335 $439 $444 forward $387 0 $-1 #
+coedge $445 107 $-1 $335 $373 $349 $405 reversed $387 0 $-1 #
+loop $446 103 $-1 $-1 $335 $343 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $447 $-1 $336 copy keep_kept ignore copy @10 FAMILY_KID 37 #
+vertex $448 50 $-1 $351 1 $449 #
+vertex $450 55 $-1 $383 0 $451 #
+straight-curve $-1 -1 $-1 5 0 -5 -1 0 0 F 0 F 10 #
+DXID-attrib $-1 -1 $-1 $339 $104 @18 ASM_FACE_FROM_STEP @8 cube-213 #
+pid_name-sg-attrib $-1 -1 $452 $340 $162 @7 Invento 1764574615 7 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $453 $341 $229 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 8 #
+fmesh-eye-attrib $-1 -1 $454 $342 $290 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $455 $-1 $343 copy keep_kept ignore copy @10 FAMILY_KID 10 #
+plane-surface $-1 -1 $-1 5 0 -5 0 0 -1 -0.1000000000000000056 0 0 forward_v I I I I #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $344 @7 unknown 1764574615 99 1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $347 @7 unknown 1764574615 95 1 #
+coedge $456 95 $-1 $457 $347 $350 $407 forward $291 0 $-1 #
+coedge $458 97 $-1 $347 $457 $438 $459 reversed $291 0 $-1 #
+edge $460 31 $-1 $441 0 $409 10 $347 $461 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $349 @7 unknown 1764574615 91 1 #
+coedge $462 91 $-1 $350 $349 $372 $429 reversed $230 0 $-1 #
+edge $463 28 $-1 $389 0 $432 10 $349 $464 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $350 @7 unknown 1764574615 93 1 #
+edge $465 30 $-1 $409 0 $466 10 $350 $467 forward @7 unknown #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $468 $-1 $351 copy keep_kept ignore copy @10 FAMILY_KID 27 #
+vertex $469 49 $-1 $351 0 $470 #
+straight-curve $-1 -1 $-1 5 0 5 0 0 -1 F 0 F 10 #
+ptlist-eye-attrib $-1 -1 $471 $353 $299 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $472 $355 $238 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 23 #
+pid_name-sg-attrib $-1 -1 $-1 $356 $301 @7 Invento 1764574615 48 1 #
+pid_name-sg-attrib $-1 -1 $473 $358 $171 @7 Invento 1764574615 22 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $474 $360 $246 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 21 #
+pid_name-sg-attrib $-1 -1 $475 $361 $174 @7 Invento 1764574615 20 1 #
+DXID-attrib $-1 -1 $-1 $363 $113 @18 ASM_EDGE_FROM_STEP @3 133 #
+pid_name-sg-attrib $-1 -1 $476 $364 $182 @7 Invento 1764574615 17 1 #
+DXID-attrib $-1 -1 $-1 $365 $116 @18 ASM_EDGE_FROM_STEP @3 130 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $477 $366 $260 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 26 #
+DXID-attrib $-1 -1 $-1 $367 $119 @18 ASM_EDGE_FROM_STEP @3 132 #
+pid_name-sg-attrib $-1 -1 $478 $368 $192 @7 Invento 1764574615 25 1 #
+pid_name-sg-attrib $-1 -1 $479 $369 $194 @7 Invento 1764574615 11 1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $371 @7 unknown 1764574615 111 1 #
+coedge $480 111 $-1 $372 $371 $457 $481 forward $267 0 $-1 #
+coedge $482 101 $-1 $439 $438 $371 $427 reversed $344 0 $-1 #
+edge $483 35 $-1 $433 0 $484 10 $426 $485 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $372 @7 unknown 1764574615 113 1 #
+edge $486 29 $-1 $466 0 $432 10 $404 $487 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $373 @7 unknown 1764574615 107 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $488 $-1 $374 copy keep_kept ignore copy @10 FAMILY_KID 38 #
+vertex $489 51 $-1 $405 1 $490 #
+vertex $491 56 $-1 $427 0 $492 #
+straight-curve $-1 -1 $-1 5 10 -5 -1 0 0 F 0 F 10 #
+DXID-attrib $-1 -1 $-1 $378 $146 @18 ASM_FACE_FROM_STEP @8 cube-219 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $380 @7 unknown 1764574615 122 1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $382 @7 unknown 1764574615 100 1 #
+coedge $493 100 $-1 $426 $382 $401 $459 forward $344 0 $-1 #
+coedge $494 102 $-1 $382 $426 $385 $444 reversed $344 0 $-1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $495 $-1 $383 copy keep_kept ignore copy @10 FAMILY_KID 34 #
+vertex $496 53 $-1 $402 0 $497 #
+straight-curve $-1 -1 $-1 -5 0 -5 0 0 1 F 0 F 10 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $385 @7 unknown 1764574615 106 1 #
+edge $498 36 $-1 $390 0 $433 10 $439 $499 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $386 @7 unknown 1764574615 108 1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $387 @7 unknown 1764574615 104 1 #
+ptlist-eye-attrib $-1 -1 $500 $388 $336 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $501 $-1 $389 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 50 #
+point $-1 -1 $-1 5 0 -5 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $502 $-1 $390 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 55 #
+point $-1 -1 $-1 -5 0 -5 #
+DXID-attrib $-1 -1 $-1 $393 $162 @18 ASM_FACE_FROM_STEP @8 cube-214 #
+pid_name-sg-attrib $-1 -1 $503 $394 $229 @7 Invento 1764574615 8 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $504 $395 $290 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 9 #
+fmesh-eye-attrib $-1 -1 $505 $396 $343 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $400 @7 unknown 1764574615 96 1 #
+coedge $506 96 $-1 $401 $400 $425 $481 reversed $291 0 $-1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $401 @7 unknown 1764574615 98 1 #
+edge $507 33 $-1 $441 0 $484 10 $401 $508 forward @7 unknown #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $509 $-1 $402 copy keep_kept ignore copy @10 FAMILY_KID 31 #
+straight-curve $-1 -1 $-1 -5 0 5 1 0 0 F 0 F 10 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $404 @7 unknown 1764574615 92 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $510 $-1 $405 copy keep_kept ignore copy @10 FAMILY_KID 28 #
+straight-curve $-1 -1 $-1 5 0 -5 0 1 0 F 0 F 10 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $511 $-1 $407 copy keep_kept ignore copy @10 FAMILY_KID 30 #
+vertex $512 52 $-1 $429 0 $513 #
+straight-curve $-1 -1 $-1 5 0 5 0 1 0 F 0 F 10 #
+ptlist-eye-attrib $-1 -1 $514 $408 $351 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $515 $-1 $409 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 49 #
+point $-1 -1 $-1 5 0 5 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $516 $411 $299 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 24 #
+pid_name-sg-attrib $-1 -1 $517 $412 $238 @7 Invento 1764574615 23 1 #
+DXID-attrib $-1 -1 $-1 $414 $171 @18 ASM_EDGE_FROM_STEP @3 136 #
+pid_name-sg-attrib $-1 -1 $518 $415 $246 @7 Invento 1764574615 21 1 #
+DXID-attrib $-1 -1 $-1 $416 $174 @18 ASM_EDGE_FROM_STEP @3 134 #
+DXID-attrib $-1 -1 $-1 $418 $182 @18 ASM_EDGE_FROM_STEP @3 131 #
+pid_name-sg-attrib $-1 -1 $519 $420 $260 @7 Invento 1764574615 26 1 #
+DXID-attrib $-1 -1 $-1 $422 $192 @18 ASM_EDGE_FROM_STEP @3 139 #
+DXID-attrib $-1 -1 $-1 $423 $194 @18 ASM_FACE_FROM_STEP @8 cube-218 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $425 @7 unknown 1764574615 112 1 #
+edge $520 32 $-1 $484 0 $466 10 $457 $521 forward @7 unknown #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $426 @7 unknown 1764574615 102 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $522 $-1 $427 copy keep_kept ignore copy @10 FAMILY_KID 35 #
+vertex $523 54 $-1 $481 0 $524 #
+straight-curve $-1 -1 $-1 -5 10 -5 0 0 1 F 0 F 10 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $525 $-1 $429 copy keep_kept ignore copy @10 FAMILY_KID 29 #
+straight-curve $-1 -1 $-1 5 10 5 0 0 -1 F 0 F 10 #
+ptlist-eye-attrib $-1 -1 $526 $431 $374 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $527 $-1 $432 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 51 #
+point $-1 -1 $-1 5 10 -5 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $528 $-1 $433 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 56 #
+point $-1 -1 $-1 -5 10 -5 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $438 @7 unknown 1764574615 101 1 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $439 @7 unknown 1764574615 103 1 #
+ptlist-eye-attrib $-1 -1 $529 $440 $383 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $530 $-1 $441 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 53 #
+point $-1 -1 $-1 -5 0 5 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $531 $-1 $444 copy keep_kept ignore copy @10 FAMILY_KID 36 #
+straight-curve $-1 -1 $-1 -5 0 -5 0 1 0 F 0 F 10 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $532 $447 $336 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 37 #
+pid_name-sg-attrib $-1 -1 $-1 $448 $389 @7 Invento 1764574615 50 1 #
+pid_name-sg-attrib $-1 -1 $-1 $450 $390 @7 Invento 1764574615 55 1 #
+DXID-attrib $-1 -1 $-1 $453 $229 @18 ASM_FACE_FROM_STEP @8 cube-215 #
+pid_name-sg-attrib $-1 -1 $533 $454 $290 @7 Invento 1764574615 9 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $534 $455 $343 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 10 #
+pid_name-sg-attrib $-1 -1 $-1 $-1 $457 @7 unknown 1764574615 97 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $535 $-1 $459 copy keep_kept ignore copy @10 FAMILY_KID 33 #
+straight-curve $-1 -1 $-1 -5 0 5 0 1 0 F 0 F 10 #
+ptlist-eye-attrib $-1 -1 $536 $460 $402 #
+ptlist-eye-attrib $-1 -1 $537 $463 $405 #
+ptlist-eye-attrib $-1 -1 $538 $465 $407 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $539 $-1 $466 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 52 #
+point $-1 -1 $-1 5 10 5 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $540 $468 $351 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 27 #
+pid_name-sg-attrib $-1 -1 $-1 $469 $409 @7 Invento 1764574615 49 1 #
+pid_name-sg-attrib $-1 -1 $541 $471 $299 @7 Invento 1764574615 24 1 #
+DXID-attrib $-1 -1 $-1 $472 $238 @18 ASM_EDGE_FROM_STEP @3 137 #
+DXID-attrib $-1 -1 $-1 $474 $246 @18 ASM_EDGE_FROM_STEP @3 135 #
+DXID-attrib $-1 -1 $-1 $477 $260 @18 ASM_EDGE_FROM_STEP @3 140 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $542 $-1 $481 copy keep_kept ignore copy @10 FAMILY_KID 32 #
+straight-curve $-1 -1 $-1 -5 10 5 1 0 0 F 0 F 10 #
+ptlist-eye-attrib $-1 -1 $543 $483 $427 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $544 $-1 $484 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 54 #
+point $-1 -1 $-1 -5 10 5 #
+ptlist-eye-attrib $-1 -1 $545 $486 $429 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $546 $488 $374 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 38 #
+pid_name-sg-attrib $-1 -1 $-1 $489 $432 @7 Invento 1764574615 51 1 #
+pid_name-sg-attrib $-1 -1 $-1 $491 $433 @7 Invento 1764574615 56 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $547 $495 $383 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 34 #
+pid_name-sg-attrib $-1 -1 $-1 $496 $441 @7 Invento 1764574615 53 1 #
+ptlist-eye-attrib $-1 -1 $548 $498 $444 #
+pid_name-sg-attrib $-1 -1 $549 $500 $336 @7 Invento 1764574615 37 1 #
+DXID-attrib $-1 -1 $-1 $504 $290 @18 ASM_FACE_FROM_STEP @8 cube-216 #
+pid_name-sg-attrib $-1 -1 $550 $505 $343 @7 Invento 1764574615 10 1 #
+ptlist-eye-attrib $-1 -1 $551 $507 $459 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $552 $509 $402 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 31 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $553 $510 $405 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 28 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $554 $511 $407 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 30 #
+pid_name-sg-attrib $-1 -1 $-1 $512 $466 @7 Invento 1764574615 52 1 #
+pid_name-sg-attrib $-1 -1 $555 $514 $351 @7 Invento 1764574615 27 1 #
+DXID-attrib $-1 -1 $-1 $516 $299 @18 ASM_EDGE_FROM_STEP @3 138 #
+ptlist-eye-attrib $-1 -1 $556 $520 $481 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $557 $522 $427 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 35 #
+pid_name-sg-attrib $-1 -1 $-1 $523 $484 @7 Invento 1764574615 54 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $558 $525 $429 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 29 #
+pid_name-sg-attrib $-1 -1 $559 $526 $374 @7 Invento 1764574615 38 1 #
+pid_name-sg-attrib $-1 -1 $560 $529 $383 @7 Invento 1764574615 34 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $561 $531 $444 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 36 #
+DXID-attrib $-1 -1 $-1 $532 $336 @18 ASM_EDGE_FROM_STEP @3 151 #
+DXID-attrib $-1 -1 $-1 $534 $343 @18 ASM_FACE_FROM_STEP @8 cube-217 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $562 $535 $459 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 33 #
+pid_name-sg-attrib $-1 -1 $563 $536 $402 @7 Invento 1764574615 31 1 #
+pid_name-sg-attrib $-1 -1 $564 $537 $405 @7 Invento 1764574615 28 1 #
+pid_name-sg-attrib $-1 -1 $565 $538 $407 @7 Invento 1764574615 30 1 #
+DXID-attrib $-1 -1 $-1 $540 $351 @18 ASM_EDGE_FROM_STEP @3 141 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $566 $542 $481 copy keep_kept ignore copy @21 INVENTOR_TRANSIENTKEY 32 #
+pid_name-sg-attrib $-1 -1 $567 $543 $427 @7 Invento 1764574615 35 1 #
+pid_name-sg-attrib $-1 -1 $568 $545 $429 @7 Invento 1764574615 29 1 #
+DXID-attrib $-1 -1 $-1 $546 $374 @18 ASM_EDGE_FROM_STEP @3 152 #
+DXID-attrib $-1 -1 $-1 $547 $383 @18 ASM_EDGE_FROM_STEP @3 148 #
+pid_name-sg-attrib $-1 -1 $569 $548 $444 @7 Invento 1764574615 36 1 #
+pid_name-sg-attrib $-1 -1 $570 $551 $459 @7 Invento 1764574615 33 1 #
+DXID-attrib $-1 -1 $-1 $552 $402 @18 ASM_EDGE_FROM_STEP @3 145 #
+DXID-attrib $-1 -1 $-1 $553 $405 @18 ASM_EDGE_FROM_STEP @3 142 #
+DXID-attrib $-1 -1 $-1 $554 $407 @18 ASM_EDGE_FROM_STEP @3 144 #
+pid_name-sg-attrib $-1 -1 $571 $556 $481 @7 Invento 1764574615 32 1 #
+DXID-attrib $-1 -1 $-1 $557 $427 @18 ASM_EDGE_FROM_STEP @3 149 #
+DXID-attrib $-1 -1 $-1 $558 $429 @18 ASM_EDGE_FROM_STEP @3 143 #
+DXID-attrib $-1 -1 $-1 $561 $444 @18 ASM_EDGE_FROM_STEP @3 150 #
+DXID-attrib $-1 -1 $-1 $562 $459 @18 ASM_EDGE_FROM_STEP @3 147 #
+DXID-attrib $-1 -1 $-1 $566 $481 @18 ASM_EDGE_FROM_STEP @3 146 #
+End-of-ASM-data 
